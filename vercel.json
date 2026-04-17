@@ -1,0 +1,7 @@
+{
+  "framework": "nextjs",
+  "regions": ["cdg1"],
+  "buildCommand": "bun run build",
+  "installCommand": "bun install",
+  "trailingSlash": false
+}
